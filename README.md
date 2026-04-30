@@ -1,4 +1,4 @@
-#Hey, I'm Suhani 👋  
+## Hey, I'm Suhani 👋  
 A Computer Science student who enjoys working with data, backend systems, and building practical solutions.
 
 I like going beyond just coding — understanding how systems work end-to-end and turning raw data into meaningful insights.
